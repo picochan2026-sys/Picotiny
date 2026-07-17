@@ -100,7 +100,7 @@ body::after {
     font-weight: 800;                                             
     letter-spacing: 1px;                                   
     margin-bottom: 6px;
-    color: #00ffcc;                                               
+    color: #7adcc8;                                               
     text-shadow: 0 0 8px rgba(0, 255, 204, 0.6),                    
                  0 0 20px rgba(0, 255, 204, 0.3);
     text-transform: uppercase;                                     
@@ -260,7 +260,7 @@ body::after {
 
 /* Эффект неонового свечения при наведении */
 .footer-link:hover {
-    color: #00ffcc; /* Бирюзовый цвет в цвет экрана плеера */
+    color: #7adcc8; /* Бирюзовый цвет в цвет экрана плеера */
     text-shadow: 0 0 10px rgba(0, 255, 204, 0.8), 
                  0 0 20px rgba(0, 255, 204, 0.4);
     transform: scale(1.15); /* Легкое увеличение при наведении */
@@ -377,8 +377,8 @@ body::after {
         top: 73.3%;
         font-family: 'Courier New', monospace;
         font-size: 15px;
-        color: #00ffcc;
-        text-shadow: 0 0 8px #00ffcc;
+        color: #7adcc8;
+        text-shadow: 0 0 8px #7adcc8;
         pointer-events: none;
         z-index: 10;
     }
